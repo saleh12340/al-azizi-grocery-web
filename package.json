@@ -1,0 +1,9 @@
+{
+  "name": "alazi-grocery-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "بقالة العزي للمواد الغذائية - نظام مبيعات ومشتريات وحسابات ومخزون وتقارير",
+  "main": "server.js",
+  "scripts": {"start":"node server.js","dev":"node server.js"},
+  "dependencies": {"express":"^5.1.0","better-sqlite3":"^12.4.1"}
+}
